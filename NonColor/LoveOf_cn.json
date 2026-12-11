@@ -1,6 +1,8 @@
 {
   "project": "爱之恋爱皇帝 of LOVE!",
-  "latest_version": "1.0.0",
+  "latest_version": "1.1.0",
   "release_url": "https://www.moyu.moe/resource/35809",
-  "messages": []
+  "messages": [
+    "v1.1: 修复安装时选择文档作为存档位置导致开头自动存档闪退，以及存读档缩略图与拖拽换位未隔离至 save_cn 目录的问题"
+  ]
 }
